@@ -20,6 +20,10 @@ Pin to a release tag (`@v1`) rather than `@main`:
 
 Don't have a token yet? See [containarium.dev/#ci](https://containarium.dev/#ci) for the 5-minute Tier 0 path (signup + mint a token at `cloud.containarium.dev/settings/api-tokens` + paste into a GitHub Secret).
 
+> **Status: beta.** You need a Containarium account and an API token (the Action calls the Containarium API to create
+> the box). `cache-key` is accepted but has no effect yet. Preview environments need the `preview-domain` input. See
+> [STATUS.md](STATUS.md) for what is left.
+
 ## Quick start
 
 In your repo:
