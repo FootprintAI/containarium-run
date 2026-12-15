@@ -6,10 +6,9 @@
 # post a comment with SSH + agent-box MCP URLs so a human or an
 # agent can debug the broken state in place.
 #
-# Status: v0 SCAFFOLD. The action surface (inputs/outputs/composition)
-# is the contract we intend to ship. Several steps have `# TODO:`
-# markers where the underlying containarium CLI or Cloud API surface
-# still needs work — see STATUS.md.
+# Status: beta. The action surface (inputs/outputs/composition) is the
+# contract we intend to keep. Some steps still have `# TODO:` markers, and
+# the `cache-key` input is accepted but has no effect yet — see STATUS.md.
 
 name: 'Containarium Run'
 description: 'Run CI in a Containarium box you can SSH into when it fails. Bring your own agent for debug-on-failure.'

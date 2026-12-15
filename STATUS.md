@@ -1,9 +1,9 @@
-# Status — what works, what doesn't (v0)
+# Status — what works, what doesn't (beta)
 
-This Action is a **scaffold**. The `action.yml` defines the contract we
-intend to ship; the bash implementation is real-looking but several
-steps depend on upstream primitives that aren't yet in place. This file
-enumerates them so the team knows what to ship next.
+This Action is in **beta**. The `action.yml` defines the contract we
+intend to keep; some steps depend on upstream primitives that are not
+yet in place, and `cache-key` is accepted but has no effect yet. This
+file enumerates what is left.
 
 ## Recent fixes (2026-05-24 → 2026-05-25 chain)
 
