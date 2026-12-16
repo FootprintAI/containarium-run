@@ -9,6 +9,8 @@ box. Unlike GitHub-hosted runners, the box is a **real Linux container**
 you can SSH into, hand off to an agent, and keep alive on failure for
 post-mortem debugging.
 
+Also listed on the [GitHub Marketplace](https://github.com/marketplace/actions/containarium-run).
+
 Pin to a release tag (`@v1`) rather than `@main`:
 
 ```yaml
